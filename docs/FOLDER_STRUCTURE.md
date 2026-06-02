@@ -1,0 +1,34 @@
+# Folder Structure
+
+```text
+startup/
+  backend/
+    prisma/
+      schema.prisma
+      seed.js
+    src/
+      server.js
+      routes.js
+      middleware.js
+      validation.js
+      errors.js
+      activity.js
+      db.js
+      config.js
+      utils.js
+  frontend/
+    src/
+      pages/
+      store/
+      api.js
+      App.jsx
+      main.jsx
+      styles.css
+  docs/
+    API.md
+    ERD.md
+    FOLDER_STRUCTURE.md
+  infra/nginx/default.conf
+  docker-compose.yml
+  README.md
+```
